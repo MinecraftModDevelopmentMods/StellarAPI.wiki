@@ -1,1 +1,1 @@
-Stellar API provides HUD Overlay.
+Stellar API provides a new feature, which is called 'HUD Overlay'.
