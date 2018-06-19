@@ -1,4 +1,4 @@
-# Welcome to the StellarAPI wiki!
+# Welcome to the Stellar API wiki!
 
 Stellar API is general API for mods related with celestial objects.
 
