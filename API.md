@@ -1,2 +1,3 @@
 Stellar API provides API related with celestial objects.
-(TODO)
+(TODO: Celestial Pack System)
+(TODO: Optical Event System)
